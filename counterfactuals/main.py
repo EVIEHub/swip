@@ -8,7 +8,7 @@ Main module providing the application logic.
 import sys
 import logging
 
-from counterfactuals.counterfactualprogram import CounterfactualProgram
+from counterfactuals.swip_counterfactualprogram import CounterfactualProgram
 
 import aspmc.config as config
 
